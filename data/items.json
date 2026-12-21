@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T13:49:17+09:00",
+  "generated_at": "2026-12-21T21:45:40+09:00",
   "generator": "harvest.py",
   "items": [
     {
@@ -11,7 +11,7 @@
       "author": "morluto",
       "published_at": "2026-04-14",
       "collected_at": "2026-12-21",
-      "views": 5058260,
+      "views": 5062720,
       "tags": [
         "claude-code",
         "agent-skills",
@@ -34,7 +34,7 @@
       "author": "affaan-m",
       "published_at": "2026-01-18",
       "collected_at": "2026-12-21",
-      "views": 3258350,
+      "views": 3260210,
       "tags": [
         "anthropic",
         "ai-agents",
@@ -57,7 +57,7 @@
       "author": "NousResearch",
       "published_at": "2025-07-22",
       "collected_at": "2026-12-21",
-      "views": 2749410,
+      "views": 2750670,
       "tags": [
         "anthropic",
         "ai",
@@ -80,7 +80,7 @@
       "author": "DietrichGebert",
       "published_at": "2026-06-12",
       "collected_at": "2026-12-21",
-      "views": 2173090,
+      "views": 2175290,
       "tags": [
         "claude-code",
         "agent-skills",
@@ -103,7 +103,7 @@
       "author": "n8n-io",
       "published_at": "2019-06-22",
       "collected_at": "2026-12-21",
-      "views": 2148080,
+      "views": 2148310,
       "tags": [
         "mcp-server",
         "ai",
@@ -126,7 +126,7 @@
       "author": "stablyai",
       "published_at": "2026-03-17",
       "collected_at": "2026-12-21",
-      "views": 1997140,
+      "views": 2010870,
       "tags": [
         "claude-code",
         "ade",
@@ -149,7 +149,7 @@
       "author": "nextlevelbuilder",
       "published_at": "2025-11-30",
       "collected_at": "2026-12-21",
-      "views": 1661190,
+      "views": 1662960,
       "tags": [
         "claude-code",
         "ai-skills",
@@ -172,7 +172,7 @@
       "author": "Graphify-Labs",
       "published_at": "2026-04-03",
       "collected_at": "2026-12-21",
-      "views": 1632860,
+      "views": 1634280,
       "tags": [
         "claude-code",
         "ai-agents",
@@ -195,7 +195,7 @@
       "author": "farion1231",
       "published_at": "2025-08-04",
       "collected_at": "2026-12-21",
-      "views": 1628160,
+      "views": 1629310,
       "tags": [
         "claude-code",
         "ai-tools",
@@ -218,7 +218,7 @@
       "author": "langchain-ai",
       "published_at": "2022-10-17",
       "collected_at": "2026-12-21",
-      "views": 1510060,
+      "views": 1510230,
       "tags": [
         "anthropic",
         "agents",
@@ -241,7 +241,7 @@
       "author": "garrytan",
       "published_at": "2026-03-11",
       "collected_at": "2026-12-21",
-      "views": 1451710,
+      "views": 1452130,
       "tags": [
         "claude-code",
         "agent-skills",
@@ -264,7 +264,7 @@
       "author": "Leonxlnx",
       "published_at": "2026-02-19",
       "collected_at": "2026-12-21",
-      "views": 1317550,
+      "views": 1318940,
       "tags": [
         "claude-code",
         "agent-skills",
@@ -287,7 +287,7 @@
       "author": "JuliusBrussee",
       "published_at": "2026-04-04",
       "collected_at": "2026-12-21",
-      "views": 1278920,
+      "views": 1279800,
       "tags": [
         "anthropic",
         "ai",
@@ -310,7 +310,7 @@
       "author": "thedotmack",
       "published_at": "2025-08-31",
       "collected_at": "2026-12-21",
-      "views": 1236260,
+      "views": 1236760,
       "tags": [
         "anthropic",
         "ai",
@@ -325,29 +325,6 @@
       "hot": true
     },
     {
-      "id": "gh-google-gemini-gemini-cli",
-      "title": "google-gemini/gemini-cli",
-      "type": "tip",
-      "summary": "An open-source AI agent that brings the power of Gemini directly into your terminal.",
-      "source": "https://github.com/google-gemini/gemini-cli",
-      "author": "google-gemini",
-      "published_at": "2025-04-17",
-      "collected_at": "2026-12-21",
-      "views": 1101510,
-      "tags": [
-        "mcp-server",
-        "ai",
-        "ai-agents",
-        "cli",
-        "gemini"
-      ],
-      "install": {
-        "kind": "note",
-        "dest_note": "github_trending/google-gemini_gemini-cli.md"
-      },
-      "hot": true
-    },
-    {
       "id": "gh-D4Vinci-Scrapling",
       "title": "D4Vinci/Scrapling",
       "type": "tip",
@@ -356,7 +333,7 @@
       "author": "D4Vinci",
       "published_at": "2024-10-13",
       "collected_at": "2026-12-21",
-      "views": 1100980,
+      "views": 1101470,
       "tags": [
         "mcp-server",
         "ai",
@@ -371,6 +348,29 @@
       "hot": true
     },
     {
+      "id": "gh-google-gemini-gemini-cli",
+      "title": "google-gemini/gemini-cli",
+      "type": "tip",
+      "summary": "An open-source AI agent that brings the power of Gemini directly into your terminal.",
+      "source": "https://github.com/google-gemini/gemini-cli",
+      "author": "google-gemini",
+      "published_at": "2025-04-17",
+      "collected_at": "2026-12-21",
+      "views": 1101470,
+      "tags": [
+        "mcp-server",
+        "ai",
+        "ai-agents",
+        "cli",
+        "gemini"
+      ],
+      "install": {
+        "kind": "note",
+        "dest_note": "github_trending/google-gemini_gemini-cli.md"
+      },
+      "hot": true
+    },
+    {
       "id": "gh-koala73-worldmonitor",
       "title": "koala73/worldmonitor",
       "type": "mcp",
@@ -379,7 +379,7 @@
       "author": "koala73",
       "published_at": "2026-01-08",
       "collected_at": "2026-12-21",
-      "views": 958850,
+      "views": 959080,
       "tags": [
         "mcp-server",
         "agent",
@@ -402,7 +402,7 @@
       "author": "cheaper-inference",
       "published_at": "2026-02-13",
       "collected_at": "2026-12-21",
-      "views": 953090,
+      "views": 953620,
       "tags": [
         "anthropic",
         "a2a",
@@ -425,7 +425,7 @@
       "author": "rtk-ai",
       "published_at": "2026-01-22",
       "collected_at": "2026-12-21",
-      "views": 905380,
+      "views": 905750,
       "tags": [
         "anthropic",
         "agentic-coding",
@@ -448,7 +448,7 @@
       "author": "mvanhorn",
       "published_at": "2026-01-23",
       "collected_at": "2026-12-21",
-      "views": 862360,
+      "views": 863530,
       "tags": [
         "mcp-server",
         "agent-skills",
@@ -471,7 +471,7 @@
       "author": "ruvnet",
       "published_at": "2025-06-02",
       "collected_at": "2026-12-21",
-      "views": 848350,
+      "views": 848600,
       "tags": [
         "mcp-server",
         "agent-memory",
@@ -494,7 +494,7 @@
       "author": "headroomlabs-ai",
       "published_at": "2026-01-07",
       "collected_at": "2026-12-21",
-      "views": 823980,
+      "views": 824190,
       "tags": [
         "anthropic",
         "agent",
@@ -517,7 +517,7 @@
       "author": "asgeirtj",
       "published_at": "2025-05-03",
       "collected_at": "2026-12-21",
-      "views": 749640,
+      "views": 749810,
       "tags": [
         "anthropic",
         "ai",
@@ -540,7 +540,7 @@
       "author": "shanraisshan",
       "published_at": "2025-10-31",
       "collected_at": "2026-12-21",
-      "views": 745110,
+      "views": 746260,
       "tags": [
         "anthropic",
         "agentic-ai",
@@ -563,7 +563,7 @@
       "author": "upstash",
       "published_at": "2025-03-26",
       "collected_at": "2026-12-21",
-      "views": 667510,
+      "views": 667720,
       "tags": [
         "mcp-server",
         "llm",
@@ -586,7 +586,7 @@
       "author": "sansan0",
       "published_at": "2025-04-28",
       "collected_at": "2026-12-21",
-      "views": 645720,
+      "views": 645860,
       "tags": [
         "mcp-server",
         "ai",
@@ -609,7 +609,7 @@
       "author": "ChromeDevTools",
       "published_at": "2025-09-11",
       "collected_at": "2026-12-21",
-      "views": 640180,
+      "views": 640320,
       "tags": [
         "mcp-server",
         "browser",
@@ -632,7 +632,7 @@
       "author": "DeusData",
       "published_at": "2026-02-24",
       "collected_at": "2026-12-21",
-      "views": 502130,
+      "views": 502230,
       "tags": [
         "mcp-server",
         "aider",
