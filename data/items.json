@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T11:49:07+09:00",
+  "generated_at": "2026-12-26T18:34:56+09:00",
   "generator": "harvest.py",
   "items": [
     {
@@ -11,7 +11,7 @@
       "author": "morluto",
       "published_at": "2026-04-14",
       "collected_at": "2026-12-26",
-      "views": 5108820,
+      "views": 5111440,
       "tags": [
         "claude-code",
         "agent-skills",
@@ -34,7 +34,7 @@
       "author": "affaan-m",
       "published_at": "2026-01-18",
       "collected_at": "2026-12-26",
-      "views": 3289930,
+      "views": 3292090,
       "tags": [
         "anthropic",
         "ai-agents",
@@ -57,7 +57,7 @@
       "author": "NousResearch",
       "published_at": "2025-07-22",
       "collected_at": "2026-12-26",
-      "views": 2762580,
+      "views": 2763210,
       "tags": [
         "anthropic",
         "ai",
@@ -80,7 +80,7 @@
       "author": "DietrichGebert",
       "published_at": "2026-06-12",
       "collected_at": "2026-12-26",
-      "views": 2197610,
+      "views": 2198520,
       "tags": [
         "claude-code",
         "agent-skills",
@@ -103,7 +103,7 @@
       "author": "n8n-io",
       "published_at": "2019-06-22",
       "collected_at": "2026-12-26",
-      "views": 2155570,
+      "views": 2155880,
       "tags": [
         "mcp-server",
         "ai",
@@ -126,7 +126,7 @@
       "author": "stablyai",
       "published_at": "2026-03-17",
       "collected_at": "2026-12-26",
-      "views": 2135560,
+      "views": 2141760,
       "tags": [
         "claude-code",
         "ade",
@@ -149,7 +149,7 @@
       "author": "nextlevelbuilder",
       "published_at": "2025-11-30",
       "collected_at": "2026-12-26",
-      "views": 1718750,
+      "views": 1721910,
       "tags": [
         "claude-code",
         "ai-skills",
@@ -172,7 +172,7 @@
       "author": "Graphify-Labs",
       "published_at": "2026-04-03",
       "collected_at": "2026-12-26",
-      "views": 1649920,
+      "views": 1650630,
       "tags": [
         "claude-code",
         "ai-agents",
@@ -195,7 +195,7 @@
       "author": "farion1231",
       "published_at": "2025-08-04",
       "collected_at": "2026-12-26",
-      "views": 1640660,
+      "views": 1641520,
       "tags": [
         "claude-code",
         "ai-tools",
@@ -218,7 +218,7 @@
       "author": "langchain-ai",
       "published_at": "2022-10-17",
       "collected_at": "2026-12-26",
-      "views": 1511910,
+      "views": 1511960,
       "tags": [
         "anthropic",
         "agents",
@@ -241,7 +241,7 @@
       "author": "garrytan",
       "published_at": "2026-03-11",
       "collected_at": "2026-12-26",
-      "views": 1458180,
+      "views": 1458370,
       "tags": [
         "claude-code",
         "agent-skills",
@@ -264,7 +264,7 @@
       "author": "Leonxlnx",
       "published_at": "2026-02-19",
       "collected_at": "2026-12-26",
-      "views": 1336160,
+      "views": 1337010,
       "tags": [
         "claude-code",
         "agent-skills",
@@ -287,7 +287,7 @@
       "author": "JuliusBrussee",
       "published_at": "2026-04-04",
       "collected_at": "2026-12-26",
-      "views": 1287670,
+      "views": 1288070,
       "tags": [
         "anthropic",
         "ai",
@@ -310,7 +310,7 @@
       "author": "thedotmack",
       "published_at": "2025-08-31",
       "collected_at": "2026-12-26",
-      "views": 1241550,
+      "views": 1241800,
       "tags": [
         "anthropic",
         "ai",
@@ -333,7 +333,7 @@
       "author": "D4Vinci",
       "published_at": "2024-10-13",
       "collected_at": "2026-12-26",
-      "views": 1105730,
+      "views": 1106050,
       "tags": [
         "mcp-server",
         "ai",
@@ -356,7 +356,7 @@
       "author": "google-gemini",
       "published_at": "2025-04-17",
       "collected_at": "2026-12-26",
-      "views": 1102710,
+      "views": 1102800,
       "tags": [
         "mcp-server",
         "ai",
@@ -379,7 +379,7 @@
       "author": "cheaper-inference",
       "published_at": "2026-02-13",
       "collected_at": "2026-12-26",
-      "views": 964620,
+      "views": 965360,
       "tags": [
         "anthropic",
         "a2a",
@@ -402,7 +402,7 @@
       "author": "koala73",
       "published_at": "2026-01-08",
       "collected_at": "2026-12-26",
-      "views": 962000,
+      "views": 962190,
       "tags": [
         "mcp-server",
         "agent",
@@ -425,7 +425,7 @@
       "author": "rtk-ai",
       "published_at": "2026-01-22",
       "collected_at": "2026-12-26",
-      "views": 911730,
+      "views": 912000,
       "tags": [
         "anthropic",
         "agentic-coding",
@@ -448,7 +448,7 @@
       "author": "mvanhorn",
       "published_at": "2026-01-23",
       "collected_at": "2026-12-26",
-      "views": 876260,
+      "views": 877040,
       "tags": [
         "mcp-server",
         "agent-skills",
@@ -471,7 +471,7 @@
       "author": "ruvnet",
       "published_at": "2025-06-02",
       "collected_at": "2026-12-26",
-      "views": 852520,
+      "views": 852720,
       "tags": [
         "mcp-server",
         "agent-memory",
@@ -494,7 +494,7 @@
       "author": "headroomlabs-ai",
       "published_at": "2026-01-07",
       "collected_at": "2026-12-26",
-      "views": 825940,
+      "views": 826080,
       "tags": [
         "anthropic",
         "agent",
@@ -517,7 +517,7 @@
       "author": "shanraisshan",
       "published_at": "2025-10-31",
       "collected_at": "2026-12-26",
-      "views": 759240,
+      "views": 759820,
       "tags": [
         "anthropic",
         "agentic-ai",
@@ -540,7 +540,7 @@
       "author": "asgeirtj",
       "published_at": "2025-05-03",
       "collected_at": "2026-12-26",
-      "views": 753140,
+      "views": 753380,
       "tags": [
         "anthropic",
         "ai",
@@ -563,7 +563,7 @@
       "author": "upstash",
       "published_at": "2025-03-26",
       "collected_at": "2026-12-26",
-      "views": 669660,
+      "views": 669730,
       "tags": [
         "mcp-server",
         "llm",
@@ -586,7 +586,7 @@
       "author": "sansan0",
       "published_at": "2025-04-28",
       "collected_at": "2026-12-26",
-      "views": 647950,
+      "views": 648080,
       "tags": [
         "mcp-server",
         "ai",
@@ -609,7 +609,7 @@
       "author": "ChromeDevTools",
       "published_at": "2025-09-11",
       "collected_at": "2026-12-26",
-      "views": 647290,
+      "views": 647570,
       "tags": [
         "mcp-server",
         "browser",
@@ -632,7 +632,7 @@
       "author": "DeusData",
       "published_at": "2026-02-24",
       "collected_at": "2026-12-26",
-      "views": 503810,
+      "views": 503850,
       "tags": [
         "mcp-server",
         "aider",
