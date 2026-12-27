@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T09:27:20+09:00",
+  "generated_at": "2026-12-27T15:56:12+09:00",
   "generator": "harvest.py",
   "items": [
     {
@@ -11,7 +11,7 @@
       "author": "morluto",
       "published_at": "2026-04-14",
       "collected_at": "2026-12-27",
-      "views": 5117360,
+      "views": 5119580,
       "tags": [
         "claude-code",
         "agent-skills",
@@ -34,7 +34,7 @@
       "author": "affaan-m",
       "published_at": "2026-01-18",
       "collected_at": "2026-12-27",
-      "views": 3297580,
+      "views": 3298950,
       "tags": [
         "anthropic",
         "ai-agents",
@@ -57,7 +57,7 @@
       "author": "NousResearch",
       "published_at": "2025-07-22",
       "collected_at": "2026-12-27",
-      "views": 2764570,
+      "views": 2765090,
       "tags": [
         "anthropic",
         "ai",
@@ -80,7 +80,7 @@
       "author": "DietrichGebert",
       "published_at": "2026-06-12",
       "collected_at": "2026-12-27",
-      "views": 2200960,
+      "views": 2201770,
       "tags": [
         "claude-code",
         "agent-skills",
@@ -95,29 +95,6 @@
       "hot": true
     },
     {
-      "id": "gh-n8n-io-n8n",
-      "title": "n8n-io/n8n",
-      "type": "tip",
-      "summary": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
-      "source": "https://github.com/n8n-io/n8n",
-      "author": "n8n-io",
-      "published_at": "2019-06-22",
-      "collected_at": "2026-12-27",
-      "views": 2156690,
-      "tags": [
-        "mcp-server",
-        "ai",
-        "apis",
-        "automation",
-        "cli"
-      ],
-      "install": {
-        "kind": "note",
-        "dest_note": "github_trending/n8n-io_n8n.md"
-      },
-      "hot": true
-    },
-    {
       "id": "gh-stablyai-orca",
       "title": "stablyai/orca",
       "type": "tip",
@@ -126,7 +103,7 @@
       "author": "stablyai",
       "published_at": "2026-03-17",
       "collected_at": "2026-12-27",
-      "views": 2152380,
+      "views": 2157190,
       "tags": [
         "claude-code",
         "ade",
@@ -141,6 +118,29 @@
       "hot": true
     },
     {
+      "id": "gh-n8n-io-n8n",
+      "title": "n8n-io/n8n",
+      "type": "tip",
+      "summary": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+      "source": "https://github.com/n8n-io/n8n",
+      "author": "n8n-io",
+      "published_at": "2019-06-22",
+      "collected_at": "2026-12-27",
+      "views": 2156910,
+      "tags": [
+        "mcp-server",
+        "ai",
+        "apis",
+        "automation",
+        "cli"
+      ],
+      "install": {
+        "kind": "note",
+        "dest_note": "github_trending/n8n-io_n8n.md"
+      },
+      "hot": true
+    },
+    {
       "id": "gh-nextlevelbuilder-ui-ux-pro-max-skill",
       "title": "nextlevelbuilder/ui-ux-pro-max-skill",
       "type": "tip",
@@ -149,7 +149,7 @@
       "author": "nextlevelbuilder",
       "published_at": "2025-11-30",
       "collected_at": "2026-12-27",
-      "views": 1729820,
+      "views": 1733030,
       "tags": [
         "claude-code",
         "ai-skills",
@@ -172,7 +172,7 @@
       "author": "Graphify-Labs",
       "published_at": "2026-04-03",
       "collected_at": "2026-12-27",
-      "views": 1652730,
+      "views": 1653470,
       "tags": [
         "claude-code",
         "ai-agents",
@@ -195,7 +195,7 @@
       "author": "farion1231",
       "published_at": "2025-08-04",
       "collected_at": "2026-12-27",
-      "views": 1642530,
+      "views": 1643140,
       "tags": [
         "claude-code",
         "ai-tools",
@@ -218,7 +218,7 @@
       "author": "langchain-ai",
       "published_at": "2022-10-17",
       "collected_at": "2026-12-27",
-      "views": 1512240,
+      "views": 1512270,
       "tags": [
         "anthropic",
         "agents",
@@ -241,7 +241,7 @@
       "author": "garrytan",
       "published_at": "2026-03-11",
       "collected_at": "2026-12-27",
-      "views": 1459420,
+      "views": 1459640,
       "tags": [
         "claude-code",
         "agent-skills",
@@ -264,7 +264,7 @@
       "author": "Leonxlnx",
       "published_at": "2026-02-19",
       "collected_at": "2026-12-27",
-      "views": 1338940,
+      "views": 1339720,
       "tags": [
         "claude-code",
         "agent-skills",
@@ -287,7 +287,7 @@
       "author": "JuliusBrussee",
       "published_at": "2026-04-04",
       "collected_at": "2026-12-27",
-      "views": 1288950,
+      "views": 1289310,
       "tags": [
         "anthropic",
         "ai",
@@ -310,7 +310,7 @@
       "author": "thedotmack",
       "published_at": "2025-08-31",
       "collected_at": "2026-12-27",
-      "views": 1242490,
+      "views": 1242600,
       "tags": [
         "anthropic",
         "ai",
@@ -333,7 +333,7 @@
       "author": "D4Vinci",
       "published_at": "2024-10-13",
       "collected_at": "2026-12-27",
-      "views": 1106560,
+      "views": 1106880,
       "tags": [
         "mcp-server",
         "ai",
@@ -356,7 +356,7 @@
       "author": "google-gemini",
       "published_at": "2025-04-17",
       "collected_at": "2026-12-27",
-      "views": 1102830,
+      "views": 1102960,
       "tags": [
         "mcp-server",
         "ai",
@@ -379,7 +379,7 @@
       "author": "cheaper-inference",
       "published_at": "2026-02-13",
       "collected_at": "2026-12-27",
-      "views": 967480,
+      "views": 967950,
       "tags": [
         "anthropic",
         "a2a",
@@ -402,7 +402,7 @@
       "author": "koala73",
       "published_at": "2026-01-08",
       "collected_at": "2026-12-27",
-      "views": 962400,
+      "views": 962540,
       "tags": [
         "mcp-server",
         "agent",
@@ -425,7 +425,7 @@
       "author": "rtk-ai",
       "published_at": "2026-01-22",
       "collected_at": "2026-12-27",
-      "views": 912700,
+      "views": 912950,
       "tags": [
         "anthropic",
         "agentic-coding",
@@ -448,7 +448,7 @@
       "author": "mvanhorn",
       "published_at": "2026-01-23",
       "collected_at": "2026-12-27",
-      "views": 878620,
+      "views": 879120,
       "tags": [
         "mcp-server",
         "agent-skills",
@@ -471,7 +471,7 @@
       "author": "ruvnet",
       "published_at": "2025-06-02",
       "collected_at": "2026-12-27",
-      "views": 853480,
+      "views": 853680,
       "tags": [
         "mcp-server",
         "agent-memory",
@@ -494,7 +494,7 @@
       "author": "headroomlabs-ai",
       "published_at": "2026-01-07",
       "collected_at": "2026-12-27",
-      "views": 826380,
+      "views": 826440,
       "tags": [
         "anthropic",
         "agent",
@@ -517,7 +517,7 @@
       "author": "shanraisshan",
       "published_at": "2025-10-31",
       "collected_at": "2026-12-27",
-      "views": 761590,
+      "views": 762300,
       "tags": [
         "anthropic",
         "agentic-ai",
@@ -540,7 +540,7 @@
       "author": "asgeirtj",
       "published_at": "2025-05-03",
       "collected_at": "2026-12-27",
-      "views": 753810,
+      "views": 753960,
       "tags": [
         "anthropic",
         "ai",
@@ -563,7 +563,7 @@
       "author": "upstash",
       "published_at": "2025-03-26",
       "collected_at": "2026-12-27",
-      "views": 669910,
+      "views": 670000,
       "tags": [
         "mcp-server",
         "llm",
@@ -586,7 +586,7 @@
       "author": "sansan0",
       "published_at": "2025-04-28",
       "collected_at": "2026-12-27",
-      "views": 648320,
+      "views": 648390,
       "tags": [
         "mcp-server",
         "ai",
@@ -609,7 +609,7 @@
       "author": "ChromeDevTools",
       "published_at": "2025-09-11",
       "collected_at": "2026-12-27",
-      "views": 648000,
+      "views": 648180,
       "tags": [
         "mcp-server",
         "browser",
@@ -632,7 +632,7 @@
       "author": "DeusData",
       "published_at": "2026-02-24",
       "collected_at": "2026-12-27",
-      "views": 503910,
+      "views": 503970,
       "tags": [
         "mcp-server",
         "aider",
