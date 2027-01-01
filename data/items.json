@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T21:21:33+09:00",
+  "generated_at": "2027-01-02T05:43:32+09:00",
   "generator": "harvest.py",
   "items": [
     {
@@ -10,8 +10,8 @@
       "source": "https://github.com/morluto/rea",
       "author": "morluto",
       "published_at": "2026-04-14",
-      "collected_at": "2027-01-01",
-      "views": 5188260,
+      "collected_at": "2027-01-02",
+      "views": 5193170,
       "tags": [
         "claude-code",
         "agent-skills",
@@ -33,8 +33,8 @@
       "source": "https://github.com/affaan-m/ECC",
       "author": "affaan-m",
       "published_at": "2026-01-18",
-      "collected_at": "2027-01-01",
-      "views": 3328870,
+      "collected_at": "2027-01-02",
+      "views": 3330860,
       "tags": [
         "anthropic",
         "ai-agents",
@@ -56,8 +56,8 @@
       "source": "https://github.com/NousResearch/hermes-agent",
       "author": "NousResearch",
       "published_at": "2025-07-22",
-      "collected_at": "2027-01-01",
-      "views": 2786660,
+      "collected_at": "2027-01-02",
+      "views": 2787650,
       "tags": [
         "anthropic",
         "ai",
@@ -79,8 +79,8 @@
       "source": "https://github.com/stablyai/orca",
       "author": "stablyai",
       "published_at": "2026-03-17",
-      "collected_at": "2027-01-01",
-      "views": 2290880,
+      "collected_at": "2027-01-02",
+      "views": 2297140,
       "tags": [
         "claude-code",
         "ade",
@@ -102,8 +102,8 @@
       "source": "https://github.com/DietrichGebert/ponytail",
       "author": "DietrichGebert",
       "published_at": "2026-06-12",
-      "collected_at": "2027-01-01",
-      "views": 2234920,
+      "collected_at": "2027-01-02",
+      "views": 2237590,
       "tags": [
         "claude-code",
         "agent-skills",
@@ -125,8 +125,8 @@
       "source": "https://github.com/n8n-io/n8n",
       "author": "n8n-io",
       "published_at": "2019-06-22",
-      "collected_at": "2027-01-01",
-      "views": 2161940,
+      "collected_at": "2027-01-02",
+      "views": 2162350,
       "tags": [
         "mcp-server",
         "ai",
@@ -148,8 +148,8 @@
       "source": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
       "author": "nextlevelbuilder",
       "published_at": "2025-11-30",
-      "collected_at": "2027-01-01",
-      "views": 1776580,
+      "collected_at": "2027-01-02",
+      "views": 1778960,
       "tags": [
         "claude-code",
         "ai-skills",
@@ -171,8 +171,8 @@
       "source": "https://github.com/Graphify-Labs/graphify",
       "author": "Graphify-Labs",
       "published_at": "2026-04-03",
-      "collected_at": "2027-01-01",
-      "views": 1677860,
+      "collected_at": "2027-01-02",
+      "views": 1680020,
       "tags": [
         "claude-code",
         "ai-agents",
@@ -194,8 +194,8 @@
       "source": "https://github.com/farion1231/cc-switch",
       "author": "farion1231",
       "published_at": "2025-08-04",
-      "collected_at": "2027-01-01",
-      "views": 1656230,
+      "collected_at": "2027-01-02",
+      "views": 1656790,
       "tags": [
         "claude-code",
         "ai-tools",
@@ -217,8 +217,8 @@
       "source": "https://github.com/langchain-ai/langchain",
       "author": "langchain-ai",
       "published_at": "2022-10-17",
-      "collected_at": "2027-01-01",
-      "views": 1514240,
+      "collected_at": "2027-01-02",
+      "views": 1514330,
       "tags": [
         "anthropic",
         "agents",
@@ -240,8 +240,8 @@
       "source": "https://github.com/garrytan/gstack",
       "author": "garrytan",
       "published_at": "2026-03-11",
-      "collected_at": "2027-01-01",
-      "views": 1467470,
+      "collected_at": "2027-01-02",
+      "views": 1467970,
       "tags": [
         "claude-code",
         "agent-skills",
@@ -263,8 +263,8 @@
       "source": "https://github.com/Leonxlnx/taste-skill",
       "author": "Leonxlnx",
       "published_at": "2026-02-19",
-      "collected_at": "2027-01-01",
-      "views": 1360960,
+      "collected_at": "2027-01-02",
+      "views": 1362450,
       "tags": [
         "claude-code",
         "agent-skills",
@@ -286,8 +286,8 @@
       "source": "https://github.com/JuliusBrussee/caveman",
       "author": "JuliusBrussee",
       "published_at": "2026-04-04",
-      "collected_at": "2027-01-01",
-      "views": 1298200,
+      "collected_at": "2027-01-02",
+      "views": 1298710,
       "tags": [
         "anthropic",
         "ai",
@@ -309,8 +309,8 @@
       "source": "https://github.com/thedotmack/claude-mem",
       "author": "thedotmack",
       "published_at": "2025-08-31",
-      "collected_at": "2027-01-01",
-      "views": 1248370,
+      "collected_at": "2027-01-02",
+      "views": 1248740,
       "tags": [
         "anthropic",
         "ai",
@@ -325,6 +325,29 @@
       "hot": true
     },
     {
+      "id": "gh-tt-a1i-archify",
+      "title": "tt-a1i/archify",
+      "type": "mcp",
+      "summary": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill & MCP server for Claude Code, Codex, Cursor and more.",
+      "source": "https://github.com/tt-a1i/archify",
+      "author": "tt-a1i",
+      "published_at": "2026-04-15",
+      "collected_at": "2027-01-02",
+      "views": 1167370,
+      "tags": [
+        "mcp-server",
+        "agent-skills",
+        "ai-agents",
+        "architecture-diagram",
+        "claude-code"
+      ],
+      "install": {
+        "kind": "note",
+        "dest_note": "github_trending/tt-a1i_archify.md"
+      },
+      "hot": true
+    },
+    {
       "id": "gh-D4Vinci-Scrapling",
       "title": "D4Vinci/Scrapling",
       "type": "tip",
@@ -332,8 +355,8 @@
       "source": "https://github.com/D4Vinci/Scrapling",
       "author": "D4Vinci",
       "published_at": "2024-10-13",
-      "collected_at": "2027-01-01",
-      "views": 1112580,
+      "collected_at": "2027-01-02",
+      "views": 1112940,
       "tags": [
         "mcp-server",
         "ai",
@@ -355,8 +378,8 @@
       "source": "https://github.com/google-gemini/gemini-cli",
       "author": "google-gemini",
       "published_at": "2025-04-17",
-      "collected_at": "2027-01-01",
-      "views": 1105110,
+      "collected_at": "2027-01-02",
+      "views": 1105160,
       "tags": [
         "mcp-server",
         "ai",
@@ -378,8 +401,8 @@
       "source": "https://github.com/cheaper-inference/OmniRoute",
       "author": "cheaper-inference",
       "published_at": "2026-02-13",
-      "collected_at": "2027-01-01",
-      "views": 985960,
+      "collected_at": "2027-01-02",
+      "views": 987830,
       "tags": [
         "anthropic",
         "a2a",
@@ -401,8 +424,8 @@
       "source": "https://github.com/koala73/worldmonitor",
       "author": "koala73",
       "published_at": "2026-01-08",
-      "collected_at": "2027-01-01",
-      "views": 967090,
+      "collected_at": "2027-01-02",
+      "views": 967420,
       "tags": [
         "mcp-server",
         "agent",
@@ -424,8 +447,8 @@
       "source": "https://github.com/rtk-ai/rtk",
       "author": "rtk-ai",
       "published_at": "2026-01-22",
-      "collected_at": "2027-01-01",
-      "views": 920500,
+      "collected_at": "2027-01-02",
+      "views": 921100,
       "tags": [
         "anthropic",
         "agentic-coding",
@@ -447,8 +470,8 @@
       "source": "https://github.com/mvanhorn/last30days-skill",
       "author": "mvanhorn",
       "published_at": "2026-01-23",
-      "collected_at": "2027-01-01",
-      "views": 892570,
+      "collected_at": "2027-01-02",
+      "views": 893260,
       "tags": [
         "mcp-server",
         "agent-skills",
@@ -470,8 +493,8 @@
       "source": "https://github.com/ruvnet/ruflo",
       "author": "ruvnet",
       "published_at": "2025-06-02",
-      "collected_at": "2027-01-01",
-      "views": 858940,
+      "collected_at": "2027-01-02",
+      "views": 859390,
       "tags": [
         "mcp-server",
         "agent-memory",
@@ -493,8 +516,8 @@
       "source": "https://github.com/headroomlabs-ai/headroom",
       "author": "headroomlabs-ai",
       "published_at": "2026-01-07",
-      "collected_at": "2027-01-01",
-      "views": 828890,
+      "collected_at": "2027-01-02",
+      "views": 829160,
       "tags": [
         "anthropic",
         "agent",
@@ -516,8 +539,8 @@
       "source": "https://github.com/shanraisshan/claude-code-best-practice",
       "author": "shanraisshan",
       "published_at": "2025-10-31",
-      "collected_at": "2027-01-01",
-      "views": 774550,
+      "collected_at": "2027-01-02",
+      "views": 775400,
       "tags": [
         "anthropic",
         "agentic-ai",
@@ -539,8 +562,8 @@
       "source": "https://github.com/asgeirtj/system_prompts_leaks",
       "author": "asgeirtj",
       "published_at": "2025-05-03",
-      "collected_at": "2027-01-01",
-      "views": 757870,
+      "collected_at": "2027-01-02",
+      "views": 758030,
       "tags": [
         "anthropic",
         "ai",
@@ -562,8 +585,8 @@
       "source": "https://github.com/upstash/context7",
       "author": "upstash",
       "published_at": "2025-03-26",
-      "collected_at": "2027-01-01",
-      "views": 672300,
+      "collected_at": "2027-01-02",
+      "views": 672500,
       "tags": [
         "mcp-server",
         "llm",
@@ -585,8 +608,8 @@
       "source": "https://github.com/sansan0/TrendRadar",
       "author": "sansan0",
       "published_at": "2025-04-28",
-      "collected_at": "2027-01-01",
-      "views": 652450,
+      "collected_at": "2027-01-02",
+      "views": 653090,
       "tags": [
         "mcp-server",
         "ai",
@@ -608,8 +631,8 @@
       "source": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
       "author": "ChromeDevTools",
       "published_at": "2025-09-11",
-      "collected_at": "2027-01-01",
-      "views": 650880,
+      "collected_at": "2027-01-02",
+      "views": 651170,
       "tags": [
         "mcp-server",
         "browser",
@@ -620,29 +643,6 @@
       "install": {
         "kind": "note",
         "dest_note": "github_trending/ChromeDevTools_chrome-devtools-mcp.md"
-      },
-      "hot": true
-    },
-    {
-      "id": "gh-DeusData-codebase-memory-mcp",
-      "title": "DeusData/codebase-memory-mcp",
-      "type": "mcp",
-      "summary": "Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent integrations and change-aware test selection.",
-      "source": "https://github.com/DeusData/codebase-memory-mcp",
-      "author": "DeusData",
-      "published_at": "2026-02-24",
-      "collected_at": "2027-01-01",
-      "views": 505330,
-      "tags": [
-        "mcp-server",
-        "aider",
-        "ast",
-        "claude-code",
-        "code-analysis"
-      ],
-      "install": {
-        "kind": "note",
-        "dest_note": "github_trending/DeusData_codebase-memory-mcp.md"
       },
       "hot": true
     },
@@ -672,7 +672,7 @@
         }
       },
       "hot": true,
-      "collected_at": "2027-01-01"
+      "collected_at": "2027-01-02"
     },
     {
       "id": "mcp-ms365",
@@ -704,7 +704,7 @@
         }
       },
       "hot": true,
-      "collected_at": "2027-01-01"
+      "collected_at": "2027-01-02"
     }
   ]
 }
